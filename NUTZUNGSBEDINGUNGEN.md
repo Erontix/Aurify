@@ -30,6 +30,8 @@ Bitte vollständig lesen. Mit der Installation bzw. Nutzung von Aurify akzeptier
 
 **2.6** Updates. Aurify zeigt an, wenn eine neue Version verfügbar ist, und installiert sie erst, wenn du zustimmst. Updates sind digital signiert; Aurify installiert nur Updates des Anbieters. Einstellungen, Lizenz und Verlauf bleiben dabei erhalten.
 
+**2.7** Automatisierungswerkzeug, keine Vermögensverwaltung. Aurify führt ausschließlich die Regeln aus, die du selbst einstellst, mit Signalen einer Quelle, die du selbst auswählst. Alle Trades erfolgen in deinem eigenen Konto, in deinem Namen, auf deine Rechnung und auf dein Risiko. Erontix trifft keine Handelsentscheidungen, verwaltet kein Geld und hat keinen Zugriff auf deine Konten oder Gelder.
+
 ## 3. Urheberrecht und Marken
 
 Aurify, das Aurify-Logo und die Software einschließlich ihrer Oberfläche, Texte und Grafiken sind urheberrechtlich geschützt und Eigentum von Erontix. MetaTrader ist eine Marke der MetaQuotes Ltd., Telegram eine Marke der Telegram Group Inc. Aurify steht in keiner Verbindung zu MetaQuotes, Telegram, Brokern oder Signalgruppen und wird von diesen weder unterstützt noch geprüft.
