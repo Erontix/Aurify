@@ -1,21 +1,100 @@
-# Aurify
+<p align="center">
+  <img src="assets/aurify-logo.svg" height="110" alt="Aurify Logo">
+</p>
 
-Offizielle Setup-Dateien für **Aurify** – Gold-Trading-Automation für XAU/USD.
+<h1 align="center">Aurify</h1>
 
-© 2026 Erontix. Alle Rechte vorbehalten.
+<p align="center">
+  <b>Gold-Trading-Automation für XAU/USD</b><br>
+  Windows-Software von Erontix
+</p>
 
-## Installieren
+<p align="center">
+  <a href="https://github.com/Erontix/Aurify/releases/latest"><b>⬇&nbsp; Aurify herunterladen</b></a>
+</p>
 
-1. Unter **Releases** die neueste `Aurify-Setup-x.y.z.exe` herunterladen.
-2. Datei starten und dem Assistenten folgen.
-3. Zum Handeln brauchst du eine Lizenz. In Aurify unter „Lizenz“ findest du „Lizenz anfragen“.
+---
 
-## Updates
+## Was ist Aurify?
 
-Aurify zeigt neue Versionen von selbst an und installiert sie erst nach deiner Zustimmung.
-Jede Version ist digital signiert – Aurify installiert nur Updates von Erontix.
+Aurify ist eine Software für deinen eigenen Windows-PC. Sie liest die Signale einer Telegram-Signalgruppe, in der du
+Mitglied bist, und setzt sie nach festen, von dir eingestellten Regeln in deinem eigenen MetaTrader-5-Konto um –
+automatisch und rund um die Uhr innerhalb der Handelszeiten, die du festlegst.
 
-## Wichtiger Hinweis
+Aurify ist **keine Anlageberatung** und **kein Signaldienst**. Die Entscheidungen, welche Signalgruppe, welches Konto
+und welches Risiko du nutzt, triffst du selbst.
 
-Trading mit Hebelprodukten ist riskant, ein Verlust des eingesetzten Geldes ist möglich.
-Aurify ist keine Anlageberatung und gibt keine Gewinngarantie.
+## Funktionen
+
+- **Signale automatisch umsetzen:** Einstieg, Stop-Loss und bis zu sieben Gewinnziele
+- **Sofort-Einstieg** bei „BUY NOW“ / „SELL NOW“ mit vorläufigen Zielen
+- **Absicherung:** Stop-Loss nachziehen, Break-Even, Anweisungen der Gruppe umsetzen
+- **Schutzregeln:** Pausen um wichtige Wirtschaftstermine, Schutz vor zu hohem Tagesverlust, einstellbare Handelszeiten
+- **Journal:** offene Trades live, Auswertung aller Trades, Kapitalkurve, Live-Feed der Signalgruppe
+- **Eigenes Programmfenster** mit Einrichtung Schritt für Schritt
+- **Sichere Anmeldung** mit 2-Faktor-Code
+- **Updates** mit „Was ist neu“ und Aktualisieren per Klick
+
+## Voraussetzungen
+
+- Windows 10 oder Windows 11 (64 Bit)
+- MetaTrader 5 mit einem **Hedging-Konto** bei einem Broker deiner Wahl
+- Ein Telegram-Konto und eine Mitgliedschaft in der Signalgruppe
+- Eine gültige **Aurify-Lizenz**
+
+## Installation
+
+1. Unter **[Releases](https://github.com/Erontix/Aurify/releases/latest)** die neueste `Aurify-Setup-x.y.z.exe`
+   herunterladen.
+2. Datei starten. Zeigt Windows *„Der Computer wurde durch Windows geschützt“*, auf **„Weitere Informationen“** und
+   dann **„Trotzdem ausführen“** klicken.
+3. Dem Assistenten folgen. Aurify öffnet sich danach von selbst.
+4. Zugang anlegen und die Einrichtung durchgehen. Für die Lizenz unter **Lizenz → „Lizenz anfragen“** deine
+   Geräte-ID schicken.
+
+Zu jeder Version steht beim Release eine **SHA256-Prüfsumme**, mit der du prüfen kannst, dass die Datei unverändert ist.
+
+## Lizenz, Urheberrecht und Kopierschutz
+
+- Aurify ist **proprietäre, urheberrechtlich geschützte Software**. © 2026 Erontix. Alle Rechte vorbehalten.
+- Die Nutzung ist nur mit einer **gültigen Lizenz** erlaubt. Jede Lizenz ist **an einen PC gebunden** (Geräte-ID) und
+  **digital signiert**.
+- **Nicht erlaubt** sind Weitergabe, Verkauf und Vermietung von Software oder Lizenzschlüsseln, das Umgehen des
+  Lizenz- und Kopierschutzes sowie Verändern, Zurückentwickeln und Dekompilieren, soweit das Gesetz es nicht
+  ausdrücklich erlaubt.
+- Vollständige Bedingungen: **[Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.md)** · Hinweise zu Open-Source-Bestandteilen:
+  **[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)**
+
+## Sicherheit und Datenschutz
+
+- Aurify läuft **lokal auf deinem PC**. Die Bedienoberfläche ist nur auf dem eigenen PC erreichbar; das Journal von
+  unterwegs ist optional und nur mit Passwort und 2-Faktor-Code zugänglich.
+- **Zugangsdaten** werden verschlüsselt auf deinem PC gespeichert.
+- **Updates und Lizenzen sind digital signiert** – Aurify installiert nur Updates von Erontix.
+- Es werden **keine Passwörter, Kontodaten oder Nachrichten** an Erontix übertragen.
+- Sicherheitslücke gefunden? Bitte vertraulich melden: **[SECURITY.md](SECURITY.md)**
+
+## ⚠️ Risikohinweis
+
+- **Trading ist riskant.** Gold (XAU/USD) wird mit Hebel gehandelt. Du kannst einen Teil oder dein gesamtes
+  eingesetztes Geld verlieren, auch schnell und mehrmals hintereinander.
+- **Keine Anlageberatung.** Aurify kennt deine finanzielle Lage nicht und gibt keine Empfehlungen.
+- **Keine Garantie.** Trefferquoten, Backtests und vergangene Ergebnisse sagen nichts Sicheres über die Zukunft.
+- **Technik kann versagen.** Internet, Telegram, MetaTrader, Broker oder der PC können ausfallen; Signale können zu
+  spät kommen oder falsch gelesen werden. Stop-Loss-Orders schützen nicht vor Kurslücken.
+- **Erst Demo.** Teste mindestens einige Wochen mit einem Demo-Konto und setze nur Geld ein, dessen Verlust du
+  verkraften kannst.
+
+## Support
+
+- In Aurify: **Hilfe** mit häufigen Fragen und **Support-Paket** (ohne Passwörter und Schlüssel)
+- Kontakt: **erontix62@gmail.com**
+
+## Marken
+
+MetaTrader ist eine Marke der MetaQuotes Ltd., Telegram eine Marke der Telegram Group Inc. Aurify steht in keiner
+Verbindung zu MetaQuotes, Telegram, Brokern oder Signalgruppen und wird von diesen weder unterstützt noch geprüft.
+
+---
+
+<p align="center"><sub>© 2026 Erontix · Aurify · Made by Erontix</sub></p>
