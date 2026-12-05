@@ -13,6 +13,10 @@
   <a href="https://github.com/Erontix/Aurify/releases/latest"><b>⬇&nbsp; Aurify herunterladen</b></a>
 </p>
 
+<p align="center">
+  <img src="assets/aurify-uebersicht.png" width="880" alt="Aurify Übersicht: Kontostand, Bot-Status und Tagesergebnis">
+</p>
+
 ---
 
 ## Was ist Aurify?
@@ -24,13 +28,34 @@ automatisch und rund um die Uhr innerhalb der Handelszeiten, die du festlegst.
 Aurify ist **keine Anlageberatung** und **kein Signaldienst**. Die Entscheidungen, welche Signalgruppe, welches Konto
 und welches Risiko du nutzt, triffst du selbst.
 
+## Neu in Version 2: die neue Oberfläche
+
+Aurify 2 sieht komplett neu aus und fühlt sich wie ein Programm aus einem Guss an.
+
+- **Start mit flüssigem Gold:** Beim Öffnen formt sich flüssiges Gold zum Aurify-Logo, auf Wunsch mit Ton.
+- **Übersicht:** Kontostand, Tagesergebnis, Bot-Status und die letzte Meldung der Gruppe auf einen Blick.
+- **Live-Trade mit Preis-Bahn:** Kurs, Einstieg, Stop und alle Ziele in Echtzeit. Du siehst sofort, welches Ziel
+  erreicht ist und wann der Trade abgesichert ist.
+- **Journal:** alle Tage und Trades zum Aufklappen, mit jedem Ziel und dem Ergebnis.
+- **Einstellungen mit einem Klick:** Risiko, Handelszeiten und Schutzregeln mit klaren Schaltern und kurzen
+  Erklärungen zum Aufklappen.
+- **Dunkel oder hell:** umschalten mit einem Klick.
+
+<p align="center">
+  <img src="assets/aurify-live.png" width="430" alt="Live-Trade mit Preis-Bahn">
+  <img src="assets/aurify-journal.png" width="430" alt="Journal mit Tagen und Trades">
+</p>
+
+<p align="center"><sub>Beispielbilder mit Daten aus einem Demo-Konto. Vergangene Ergebnisse sind keine Garantie für künftige Gewinne.</sub></p>
+
 ## Funktionen
 
 - **Signale automatisch umsetzen:** Einstieg, Stop-Loss und bis zu sieben Gewinnziele
 - **Sofort-Einstieg** bei „BUY NOW“ / „SELL NOW“ mit vorläufigen Zielen
 - **Absicherung:** Stop-Loss nachziehen, Break-Even, Anweisungen der Gruppe umsetzen
 - **Schutzregeln:** Pausen um wichtige Wirtschaftstermine, Schutz vor zu hohem Tagesverlust, einstellbare Handelszeiten
-- **Journal:** offene Trades live, Auswertung aller Trades, Kapitalkurve, Live-Feed der Signalgruppe
+- **Journal:** offene Trades live, Auswertung aller Trades, Kapitalkurve, Meldungen der Signalgruppe
+- **Handy-Steuerung:** Meldung bei jedem Trade und Bot ein/aus von unterwegs, über deinen eigenen Telegram-Bot
 - **Eigenes Programmfenster** mit Einrichtung Schritt für Schritt
 - **Sichere Anmeldung** mit 2-Faktor-Code
 - **Updates** mit „Was ist neu“ und Aktualisieren per Klick
