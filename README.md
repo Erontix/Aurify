@@ -42,8 +42,11 @@ Aurify 2 sieht komplett neu aus und fühlt sich wie ein Programm aus einem Guss 
 - **Dunkel oder hell:** umschalten mit einem Klick.
 
 <p align="center">
-  <img src="assets/aurify-live.png" width="430" alt="Live-Trade mit Preis-Bahn">
-  <img src="assets/aurify-journal.png" width="430" alt="Journal mit Tagen und Trades">
+  <img src="assets/aurify-live.png" width="880" alt="Live-Trade mit Preis-Bahn">
+</p>
+
+<p align="center">
+  <img src="assets/aurify-journal.png" width="880" alt="Journal mit Tagen und Trades">
 </p>
 
 <p align="center"><sub>Beispielbilder mit Daten aus einem Demo-Konto. Vergangene Ergebnisse sind keine Garantie für künftige Gewinne.</sub></p>
