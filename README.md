@@ -58,6 +58,8 @@ Aurify 2 sieht komplett neu aus und fühlt sich wie ein Programm aus einem Guss 
 - **Absicherung:** Stop-Loss nachziehen, Break-Even, Anweisungen der Gruppe umsetzen
 - **Schutzregeln:** Pausen um wichtige Wirtschaftstermine, Schutz vor zu hohem Tagesverlust, einstellbare Handelszeiten
 - **Journal:** offene Trades live, Auswertung aller Trades, Kapitalkurve, Meldungen der Signalgruppe
+- **Von unterwegs ansehen:** Übersicht, Live-Trade und Journal im Browser, z. B. im Büro (optional, nur mit Passwort
+  und 2-Faktor-Code)
 - **Handy-Steuerung:** Meldung bei jedem Trade und Bot ein/aus von unterwegs, über deinen eigenen Telegram-Bot
 - **Eigenes Programmfenster** mit Einrichtung Schritt für Schritt
 - **Sichere Anmeldung** mit 2-Faktor-Code
@@ -95,9 +97,11 @@ Zu jeder Version steht beim Release eine **SHA256-Prüfsumme**, mit der du prüf
 
 ## Sicherheit und Datenschutz
 
-- Aurify läuft **lokal auf deinem PC**. Die Bedienoberfläche ist nur auf dem eigenen PC erreichbar; das Journal von
-  unterwegs ist optional und nur mit Passwort und 2-Faktor-Code zugänglich.
-- **Zugangsdaten** werden verschlüsselt auf deinem PC gespeichert.
+- Aurify läuft **lokal auf deinem PC**. Die Bedienoberfläche ist nur auf dem eigenen PC erreichbar. Die Ansicht von
+  unterwegs ist optional, nur zum Ansehen (keine Einstellungen, kein Bot-Schalter) und nur mit Passwort und
+  2-Faktor-Code zugänglich.
+- **Zugangsdaten und die Telegram-Anmeldung** werden verschlüsselt auf deinem PC gespeichert, nur dein
+  Windows-Benutzer kann sie öffnen.
 - **Updates und Lizenzen sind digital signiert** – Aurify installiert nur Updates von Erontix.
 - Es werden **keine Passwörter, Kontodaten oder Nachrichten** an Erontix übertragen.
 - Sicherheitslücke gefunden? Bitte vertraulich melden: **[SECURITY.md](SECURITY.md)**
